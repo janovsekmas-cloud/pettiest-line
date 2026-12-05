@@ -1,0 +1,1 @@
+This repository contains a Python program designed for a writing competition entry. It outputs a concise, humorous one-line sentence to the designated output directory.
